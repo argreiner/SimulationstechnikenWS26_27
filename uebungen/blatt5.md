@@ -15,8 +15,8 @@ bei $$r=b_1$$ eine Wärmemenge $$q=-\kappa\frac{\partial T}{\partial r}$$ eintra
 An der Ausswand des Rohres herrsche eine Temeperatur $$T(b_2)=T_0$$.
 <figure>
   <img src="{{ site.baseurl }}/figs/Rohr.png" alt="Rohr">
-  <figcaption align="center">Abbildung 1: Rohrquerschnitt mit Inneradius $$b_1$$ 
-                             und Aussenradius $$b_2$$.
+  <figcaption align="center">Abbildung 1: Rohrquerschnitt mit Inneradius $b_1$ 
+                             und Aussenradius $b_2$.
   </figcaption>
 </figure>
 
@@ -43,7 +43,7 @@ $$
 mit den Randbedingungen 
 
 $$
-\kappa\frac{\text{d} T(r)}{\text{d} r}\right|_{r=b_1}=-q\text{ und }T(b_2)=T_0
+\left.\kappa\frac{\text{d} T(r)}{\text{d} r}\right|_{r=b_1}=-q\text{ und }T(b_2)=T_0
 $$
 
 # Aufgaben
