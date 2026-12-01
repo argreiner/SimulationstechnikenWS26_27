@@ -50,7 +50,7 @@ $$
 
 1. Geben Sie die analytische Lösung für das Randwerproblem an.
 2. Wählen Sie $$b_1=1$$, $$b_2=2$$, $$q=1$$ und $$T(b_2)=0$$. 
-   Setzen Sie 4 Kollokationspunkte auf die Rohrwand (siehe Abb. 2).
+   Setzen Sie 4 Gitterpunkte auf die Rohrwand (siehe Abb. 2).
    Nehmen Sie 4 lineare Basisfunktionen an. Wie lauten diese? Stellen Sie
    das Gleichungssystem für die Freiheitsgrade auf, arbeiten Sie die
    Randbedingungen ein und lösen Sie die dieses. **Zwischenabgabe bis 14.12. um 0000h**
