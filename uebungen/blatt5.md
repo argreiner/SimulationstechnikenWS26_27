@@ -53,7 +53,7 @@ $$
    Setzen Sie 4 Kollokationspunkte auf die Rohrwand (siehe Abb. 2).
    Nehmen Sie 4 lineare Basisfunktionen an. Wie lauten diese? Stellen Sie
    das Gleichungssystem für die Freiheitsgrade auf, arbeiten Sie die
-   Randbedingungen ein und lösen Sie die dieses. ** Zwischenabgabe bis 14.12. um 0000h **
+   Randbedingungen ein und lösen Sie die dieses. **Zwischenabgabe bis 14.12. um 0000h**
 3. Nutzen Sie nun die Bibliothek *dolfinX* und erhöhen Sie die Zahl der 
    Kollokationspunkte. Geben Sie einen Graphen der Lösung an.
 
@@ -63,3 +63,4 @@ $$
   </figcaption>
 </figure>
 
+## Abgabe 21.12.2026, 0000h
