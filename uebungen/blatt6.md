@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Übung 6: Der Biegebalken mit FE"
+title: "Übung 6: Der Biegebalken mit Hermite'schen Basisfunktionen"
 nav_order: 26
 parent: Übungen
 ---
@@ -25,13 +25,16 @@ die berechnete Auslenkung mit der analytischen Lösung verglichen werden.
 Betrachtet wird der in der Abbildung dargestellte eindimensionale Biegebalken
 mit rechteckigem Querschnitt. Der Balken ist an beiden Enden fest eingespannt
 und wird durch eine konstante Streckenlast belastet.
-Für den Balken gelten die folgenden Parameter: $L=1m$, $E=210GPa$, $b=10mm$ uns
-$h=22.9mm$, sowie die konstante Streckenlast $q(x)$. Für das
+Für den Balken gelten die folgenden Parameter: $$L=1m$$, $$E=210GPa$$, $$b=10mm$$ uns
+$$h=22.9mm$$, sowie die konstante Streckenlast $$q(x)$$. Für das
 Flächenträgheitsmoment gilt
+
 $$ I=\frac{bh^3}{12} $$
 
 Die Durchbiegung des Balkens wird durch die Euler-Bernoulli-Balkengleichung 
-$$\fraq{\text{d}^2}{\text{d}x^2}\left(EI \fraq{\text{d}^2 u(x,y)}{\text{d}x^2}=q(x)$$
+
+$$\fraq{\text{d}^2}{\text{d}x^2}\left(EI \fraq{\text{d}^2 u(x,y)}{\text{d}x^2}\right)=q(x)$$
+
 beschrieben.
 
 ## Teilaufgabe 1
@@ -54,9 +57,9 @@ analytischen Lösung grafisch dar. Bedenken Sie, dass der Lösungsvektor der
 numerischen Lösung $$u(x)$$ und $$u′(x)$$ enthält. Vergleichen Sie die beiden
 Lösungen und bestimmen Sie den Fehler der numerischen Lösung.
 ## Teilaufgabe 4
-Vorgegeben sei die Auslenkung $u(x)=x^2(l-x)^2$$. Wie lautet die zugehörige
+Vorgegeben sei die Auslenkung $$u(x)=x^2(l-x)^2$$. Wie lautet die zugehörige
 Streckenlast $$q(x)$$. Überprüfen Sie das Ergebnis durch eine FE-Rechnung und
 stellen sie die FE-Lösung graphish im Vergleich zur geforderten Durchbiegung
-$u(x)=x^2(l-x)^2$$ dar. 
+$$u(x)=x^2(l-x)^2$$ dar. 
 
 ## Abgabe 11.1.2027, 0000h
