@@ -39,7 +39,7 @@ beschrieben.
 
 ## Teilaufgabe 1
 Bestimmen Sie die analytische Lösung $$u(x)$$ für den in der Abbildung
-gegebenen Biegebalken und einer Streckenlast $q=1000N/m$.  Leiten Sie dazu
+gegebenen Biegebalken und einer Streckenlast $$q=1000N/m$$.  Leiten Sie dazu
 zunächst die notwendigen Randbedingungen aus der Festlagerung an beiden Enden
 des Balkens her. Tipp: Nutzen Sie Integration zur Bestimmung der analytischen
 Lösung.
