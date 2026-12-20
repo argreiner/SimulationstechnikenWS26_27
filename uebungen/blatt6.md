@@ -33,7 +33,7 @@ $$ I=\frac{bh^3}{12} $$
 
 Die Durchbiegung des Balkens wird durch die Euler-Bernoulli-Balkengleichung 
 
-$$\fraq{\text{d}^2}{\text{d}x^2}\left(EI \fraq{\text{d}^2 u(x,y)}{\text{d}x^2}\right)=q(x)$$
+$$\fraq{d^2}{dx^2}\left(EI \fraq{d^2 u(x,y)}{dx^2}\right)=q(x)$$
 
 beschrieben.
 
